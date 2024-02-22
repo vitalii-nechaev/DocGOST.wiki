@@ -5,7 +5,7 @@
     <h1>ДокГОСТ</h1>
 
     <p>Программа DocGOST предназначена для формирования спецификации и перечня элементов в соответствии с ЕСКД из проекта Altium Designer.</p>
-    <p>DocGost – программа с открытым исходным кодом. С ним можно ознакомится по <a href="https://github.com/vitalii-nechaev/DocGOST?ysclid=lf0vw3sux3906987211">ссылке</a>.</p>
+    <p>DocGost – программа с открытым исходным кодом. С ним можно ознакомится по <a href="https://github.com/vitalii-nechaev/DocGOST/releases/download/v0.77/DocGOST_v0.77.zip">ссылке</a>.</p>
     
     <h2>Установка программы</h2>    
     <p>Программа может быть установлена на компьютер под управлением операционной системой Windows с версией .Net Framework не ниже 4.5.1.</p>
@@ -15,7 +15,7 @@
     <p>Для запуска программы нужно выполнить файл DocGOST.exe.</p>
 
     <h2>Пример работы с программой</h2>
-    <p>Для работы с примером загрузите архив по <a href="http://www.электроника-и-программирование.рф/1_docgost_files/%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80.zip">ссылке</a> и распакуйте его на своём компьютере, например, на диск С:</p>
+    <p>Для работы с примером загрузите архив по <a href="http://www.xn-----6kccalfmhwcdcrbm1aajnghfrqjce3b0z.xn--p1ai/1_docgost_files/%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80.zip">ссылке</a> и распакуйте его на своём компьютере, например, на диск С:</p>
 
     <div class = "image">     
     <img width="464" alt="img1" src="https://github.com/vitalii-nechaev/DocGOST/assets/45718460/bec5b52c-11b2-4125-a262-8d1238c582ea">
